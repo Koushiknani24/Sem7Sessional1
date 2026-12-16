@@ -8,4 +8,4 @@ A single-page SGPA, re-evaluation and CGPA planner for CSE 4th year, 1st semeste
 - Re-evaluation prediction: recommended when WGP is within 0.30 of the next cut-off
 - Expected CGPA from your past CGPA and semesters (or credits)
 
-Open `index.html` in a browser. Done by Mikhila.
+Open `index.html` in a browser. Done with ❤️ by Sri Mikhila Eduballi.
